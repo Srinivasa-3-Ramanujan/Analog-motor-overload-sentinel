@@ -3,7 +3,6 @@
 An all-analog motor overload protection circuit with a **time-delayed (inverse-time style) trip**. It watches the motor current through a shunt resistor, ignores short harmless surges, and cuts the motor off through a relay when an overload lasts too long.
 
 Semester project for Analog Electronics (VIT Vellore).
-**Team:** Srinivasa and Bhuvanesh A G
 
 ---
 
