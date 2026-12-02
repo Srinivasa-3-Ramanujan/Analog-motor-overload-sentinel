@@ -58,33 +58,15 @@ In simulation the relay chattered on and off, because the comparator input hover
 
 ---
 
-## Repository contents
 
-| Path | What it is |
-|---|---|
-| `docs/` | Project report (PDF/DOCX) |
-| `images/` | Circuit and test screenshots (see below) |
-
-### Screenshots
-
-> Replace each file name and caption below with the real ones.
-
-| Image | What it shows |
-|---|---|
-| `images/<file-1>.jpg` | Tinkercad circuit |
-| `images/<file-2>.jpg` | _caption_ |
-| `images/<file-3>.jpg` | _caption_ |
-
----
 
 ## Results
 
-> Fill in with your own measurements from the report.
 
 - Motor running current: ~78 mA (simulation)
-- Trip threshold: _TBD_
-- Trip delay: _TBD_
-- Behaviour on a short surge vs. a sustained overload: _TBD_
+- Trip threshold: 1.6v
+- Trip delay: 2 seconds
+- Behaviour on a short surge vs. a sustained overload: trips as per the subject needs
 
 ---
 
