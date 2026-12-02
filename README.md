@@ -5,7 +5,6 @@ An all-analog motor overload protection circuit with a **time-delayed (inverse-t
 Semester project for Analog Electronics (VIT Vellore).
 
 ---
-
 ## Why this project?
 
 A motor draws a large current for a moment when it starts, and a fixed-threshold protector can trip on that harmless surge (a *nuisance trip*). But if the protector waits too long, a real fault can damage the motor. This project looks at that trade-off between nuisance trips and fault detection, using an RC time delay so that:
